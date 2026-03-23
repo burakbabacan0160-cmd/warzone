@@ -1,0 +1,54 @@
+[debug] [2026-03-11T17:14:26.298Z] ----------------------------------------------------------------------
+[debug] [2026-03-11T17:14:26.300Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\Pc\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2026-03-11T17:14:26.300Z] CLI Version:   15.9.1
+[debug] [2026-03-11T17:14:26.301Z] Platform:      win32
+[debug] [2026-03-11T17:14:26.301Z] Node Version:  v24.13.0
+[debug] [2026-03-11T17:14:26.301Z] Time:          Wed Mar 11 2026 20:14:26 GMT+0300 (GMT+03:00)
+[debug] [2026-03-11T17:14:26.301Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\Pc
+
+Before we get started, keep in mind:
+
+  * You are initializing within an existing Firebase project directory
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2026-03-11T17:14:40.668Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-03-11T17:14:40.668Z] > authorizing via signed-in user (burakbabacan0160@gmail.com)
+[debug] [2026-03-11T17:14:40.670Z] Checked if tokens are valid: false, expires at: 1773226738682
+[debug] [2026-03-11T17:14:40.670Z] Checked if tokens are valid: false, expires at: 1773226738682
+[debug] [2026-03-11T17:14:40.670Z] > refreshing access token with scopes: []
+[debug] [2026-03-11T17:14:40.671Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-03-11T17:14:40.672Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-03-11T17:14:40.863Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-03-11T17:14:40.863Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-03-11T17:14:40.875Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/moda-c49b7 [none]
+[debug] [2026-03-11T17:14:41.244Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/moda-c49b7 200
+[debug] [2026-03-11T17:14:41.244Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/moda-c49b7 {"projectId":"moda-c49b7","projectNumber":"948743733715","displayName":"MODA","name":"projects/moda-c49b7","resources":{"hostingSite":"moda-c49b7"},"state":"ACTIVE","etag":"1_b2250364-a960-4e93-9d83-08bcbf02b90b"}
+[info] i  Using project moda-c49b7 (MODA) . 
+[info] 
+=== Hosting Setup
+[debug] [2026-03-11T17:14:41.264Z] Checked if tokens are valid: true, expires at: 1773252879864
+[debug] [2026-03-11T17:14:41.265Z] Checked if tokens are valid: true, expires at: 1773252879864
+[debug] [2026-03-11T17:14:41.265Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/moda-c49b7 [none]
+[debug] [2026-03-11T17:14:41.513Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/moda-c49b7 200
+[debug] [2026-03-11T17:14:41.513Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/moda-c49b7 {"projectId":"moda-c49b7","projectNumber":"948743733715","displayName":"MODA","name":"projects/moda-c49b7","resources":{"hostingSite":"moda-c49b7"},"state":"ACTIVE","etag":"1_b2250364-a960-4e93-9d83-08bcbf02b90b"}
+[info] 
+[info] Your public directory is the folder (relative to your project directory) that
+[info] will contain Hosting assets to be uploaded with firebase deploy. If you
+[info] have a build process for your assets, use your build's output directory.
+[info] 

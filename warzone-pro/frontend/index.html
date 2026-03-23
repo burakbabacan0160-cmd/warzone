@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>frontend</title>
+  </head>
+  <body>
+    <div id="root">
+       <div style="background-color: #000; color: #fff; height: 100vh; display: flex; align-items: center; justify-content: center;">
+         <h3>Loading Warzone Pro... (If stuck, check console)</h3>
+       </div>
+    </div>
+    <script>
+      window.onerror = function(msg, url, line, col, error) {
+         document.body.innerHTML += `<div style="color:red; background:black; padding:20px; z-index:9999; position:fixed; top:0;">
+           <h2>Global Error:</h2>
+           <p>${msg}</p>
+           <p>${url}:${line}:${col}</p>
+         </div>`;
+      };
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
